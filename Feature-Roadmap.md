@@ -1,0 +1,2 @@
+- Provide a quick DNS (dnsmasq? python dns lib?) provider for mobile testing w/ substance expose
+- Containerize unison and unox
